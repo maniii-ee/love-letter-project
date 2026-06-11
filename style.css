@@ -1,0 +1,11 @@
+body{
+    text-align: center;
+    background-color: antiquewhite;
+}
+#submit{
+    cursor: pointer;
+    border-radius: 5px;
+}
+button:hover{
+    background-color: azure;
+}
